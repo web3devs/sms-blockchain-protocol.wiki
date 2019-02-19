@@ -1,4 +1,4 @@
-Welcome to the sms-blockchain-protocol wiki!
+Add contributing instructions to README
 
 connect DB and test
 
